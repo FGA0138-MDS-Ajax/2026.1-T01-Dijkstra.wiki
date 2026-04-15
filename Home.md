@@ -1,0 +1,1 @@
+Start of the git wiki pages for documentations proposes only. First page just to get started the base for pull or fetch. 
